@@ -1,0 +1,34 @@
+# Ye Lin Phyo
+
+> Personal portfolio of Ye Lin Phyo, a software engineer and full-stack developer active since 2019, covering web development, mobile applications, databases, and competition awards.
+
+## Sections
+
+- [Home](https://yelinphyo.dev/#home): Hero introduction and hiring call to action.
+- [About](https://yelinphyo.dev/#about): Background summary and career overview since 2019.
+- [Services](https://yelinphyo.dev/#services): Full-stack web, backend, mobile app, and database development offerings.
+- [Skills](https://yelinphyo.dev/#skills): Technical stack, proficiency ratings, tooling, and soft skills.
+- [Awards](https://yelinphyo.dev/#awards): ICT and technology competition placements.
+- [Projects](https://yelinphyo.dev/#projects): Portfolio showcase section.
+- [Contact](https://yelinphyo.dev/#contact): Direct contact details and inquiry form.
+
+## Capabilities
+
+- Frontend: Responsive interfaces using Vue.js and Nuxt.js.
+- Backend: Application APIs and services in Node.js, Express, NestJS, Egg.js, and PHP (including Laravel).
+- Mobile: Cross-platform and Android apps using Flutter, Java, and Vue (Quasar & Vant).
+- Databases: MySQL, SQLite, and PostgreSQL.
+- Tooling & Workflow: GitHub, GitLab, Figma, and Firebase.
+
+## Recognition
+
+- First Runner-Up — First ICT Project Show & Competition (2018), Computer University Magway (ADM Android Application).
+- Winner — Second ICT Project Show & Competition (2019), Computer University Magway (Secure4U Android Application).
+- Rank 2 — Upper Myanmar Science & Technology Fair (2018) (CropTrade Android Application).
+- Rank 7 — Upper Myanmar, Samsung Tech Institute Myanmar (2017) (Staff Entrance Android Application).
+
+## Contact
+
+- Email: yelinphyocu@gmail.com
+- Location: No. 34, Mae Zi Gone Rd, Hlaing Township, Yangon, Myanmar
+- Phone: 09459997942
